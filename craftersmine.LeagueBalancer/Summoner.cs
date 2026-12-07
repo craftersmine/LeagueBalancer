@@ -112,7 +112,7 @@ namespace craftersmine.LeagueBalancer
         public async void Initialize()
         {
             SummonerLeague[] leagues =
-                await App.SummonerLeaguesApiClient.GetLeagueEntriesForSummonerByIdAsync(Region.Region, SummonerInfo.Id);
+                await App.SummonerLeaguesApiClient.GetLeagueEntriesForSummonerByPuuidAsync(Region.Region, SummonerInfo.RiotPuuid);
 
             foreach (var league in leagues)
             {
